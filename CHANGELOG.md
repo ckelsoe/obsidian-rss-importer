@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.2] - 2026-12-03
+
+### Changed
+
+- Uses Turndown 7.2.5 to convert article HTML to Markdown. Long articles convert faster, and the Markdown is the same.
+
 ## [1.1.1] - 2026-11-13
 
 ### Fixed
